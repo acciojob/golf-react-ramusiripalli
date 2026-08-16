@@ -1,0 +1,16 @@
+Browserslist: caniuse-lite is outdated. Please run:
+npx browserslist@latest --update-db
+
+Why you should do it regularly:
+https://github.com/browserslist/browserslist#browsers-data-updating
+PASS src/components/App.test.js (35.311 s)
+  Golf Game App
+    √ renders start button initially with class 'start' (93 ms)
+    √ clicking start button renders ball with class 'ball' and hides start button (16 ms)
+    √ pressing ArrowRight key moves ball right by 5px (15 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        69.032 s
+Ran all test suites.

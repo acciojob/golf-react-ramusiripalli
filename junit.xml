@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="0" time="16.56">
+  <testsuite name="Golf Game App" errors="0" failures="0" skipped="0" timestamp="2026-08-16T10:05:25" time="10.259" tests="3">
+    <testcase classname="Golf Game App renders start button initially with class &apos;start&apos;" name="Golf Game App renders start button initially with class &apos;start&apos;" time="0.195">
+    </testcase>
+    <testcase classname="Golf Game App clicking start button renders ball with class &apos;ball&apos; and hides start button" name="Golf Game App clicking start button renders ball with class &apos;ball&apos; and hides start button" time="0.028">
+    </testcase>
+    <testcase classname="Golf Game App pressing ArrowRight key moves ball right by 5px" name="Golf Game App pressing ArrowRight key moves ball right by 5px" time="0.036">
+    </testcase>
+  </testsuite>
+</testsuites>
